@@ -1,0 +1,15 @@
+{
+  "name": "docker-cours4",
+  "version": "1.0.0",
+  "description": "Calculatrice web simple pour déploiement sur Render.com",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
